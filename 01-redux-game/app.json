@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "orientation": "portrait",
+    "android": {
+      "package": "com.example.pandaguard"
+    },
+    "name": "Panda Guard",
+    "slug": "01-redux-game",
+    "version": "1.0.0"
+  }
+}

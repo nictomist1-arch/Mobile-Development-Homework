@@ -1,0 +1,21 @@
+{
+  "name": "01-redux-game",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react-dom": "19.3.0",
+    "expo": "~58.1.4",
+    "react-native": "0.88.2",
+    "@reduxjs/toolkit": "^2.11.0",
+    "react": "19.3.0",
+    "@expo/metro-runtime": "~58.0.0",
+    "react-redux": "^9.2.0",
+    "react-native-web": "^0.22.0"
+  },
+  "scripts": {
+    "start": "expo start",
+    "web": "expo start --web",
+    "android": "expo start --android"
+  },
+  "main": "index.js"
+}
