@@ -20,3 +20,17 @@
     npm run start -w 03-expo-starter
 
 Выбрать нужную команду и открыть Expo Go по QR. Для веба использовать npm run game, npm run todo, npm run starter. Скриншоты находятся в screenshots. Папки build, node_modules и локальные конфиги исключены.
+
+## Результаты реальных проверок (24.12.2026)
+
+- StarPatrol: Gradle 8.0, `BUILD SUCCESSFUL`, APK установлен на Android 16 (API 36), открыт главный экран.
+- Expo Starter: Web и Expo Go на Android 16; кнопка увеличивает счётчик, сброс проверен в вебе.
+- Panda Guard: Web — запуск, очки за правильную цель, четыре ошибки и завершение; Android 16 — запущена игровая сессия через Expo Go.
+- Clarity ToDo: Web и Android 16 — экран действительно загружен, прежняя полная проверка в файле 02-todo/qa-expo-result.txt. Новые снимки — не макеты.
+- Физический телефон для первого задания пока не подключён, поэтому его запуск не считается проверенным.
+
+| StarPatrol (Android 16) | Expo Starter (Expo Go) | Panda Guard (Expo Go) | Clarity (Expo Go) |
+| --- | --- | --- | --- |
+| <img src="screenshots/starpatrol-emulator.png" width="180"> | <img src="screenshots/expo-starter-android.png" width="180"> | <img src="screenshots/panda-guard-android.png" width="180"> | <img src="screenshots/clarity-todo-android.png" width="180"> |
+
+Веб проверка: [игровая цель](screenshots/panda-guard-target.png), [конец игры](screenshots/panda-guard-game-over.png), [Expo счётчик](screenshots/expo-starter-web.png), [ToDo](screenshots/clarity-todo-web.png).
