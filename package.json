@@ -1,0 +1,1 @@
+{"name":"mobile-homework","private":true,"workspaces":["01-redux-game","02-todo","03-expo-starter"],"scripts":{"game":"npm run web -w 01-redux-game","todo":"npm run web -w 02-todo","starter":"npm run web -w 03-expo-starter"}}

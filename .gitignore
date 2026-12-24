@@ -1,0 +1,8 @@
+node_modules/
+.expo/
+dist/
+build/
+*.log
+local.properties
+.env
+.env.*
