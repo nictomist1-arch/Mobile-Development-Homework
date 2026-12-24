@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "orientation": "portrait",
+    "android": {
+      "package": "com.example.expostarter"
+    },
+    "name": "Expo Starter",
+    "slug": "03-expo-starter",
+    "version": "1.0.0"
+  }
+}

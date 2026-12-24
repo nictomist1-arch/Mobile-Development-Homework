@@ -1,0 +1,6 @@
+import React,{useState} from 'react';
+import {StyleSheet,View,Text,Pressable} from 'react-native';
+export default function App(){
+const [count,setCount]=useState(0);
+return <View style={s.root}><Text style={s.kicker}>ПЕРВОЕ ПРИЛОЖЕНИЕ</Text><Text style={s.title}>Привет, Expo!</Text><Text style={s.info}>React Native · JavaScript · счётчик</Text><View style={s.card}><Text style={s.number}>{count}</Text><Pressable style={s.button} onPress={()=>setCount(count+1)}><Text style={s.btn}>Нажать +1</Text></Pressable><Pressable onPress={()=>setCount(0)}><Text style={s.reset}>Сбросить</Text></Pressable></View></View>;}
+const s=StyleSheet.create({root:{flex:1,justifyContent:'center',alignItems:'center',backgroundColor:'#121a32',padding:24},kicker:{fontSize:12,fontWeight:'700',letterSpacing:3,color:'#9ec9ff'},title:{fontSize:36,fontWeight:'bold',color:'#f5f7ff',marginTop:10},info:{color:'#a7b9d1',fontSize:16,marginTop:8},card:{width:'100%',maxWidth:300,backgroundColor:'#263752',borderRadius:22,padding:24,marginTop:34,alignItems:'center'},number:{fontSize:72,color:'#f5f7ff',fontWeight:'bold'},button:{width:'100%',backgroundColor:'#9ec9ff',borderRadius:12,padding:14,marginTop:18,alignItems:'center'},btn:{fontSize:18,color:'#121a32',fontWeight:'bold'},reset:{color:'#ccdaef',padding:16}});
